@@ -1,8 +1,8 @@
 {
- "versionCode": 85,
- "versionName": "2.74",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.74.apk",
- "sha256": "e0f4d8926840064ba89ea0ac85a7c599ce6080c26e7c63531754980b25c3b42e",
- "notes": "الطلب بقى يوصل فعلًا للخدمة بالمكان المحفوظ، والابتهال بيرجع لمكانه هو كمان",
- "builtAt": "2026-12-17T14:07:00Z"
+ "versionCode": 86,
+ "versionName": "2.75",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.75.apk",
+ "sha256": "46e371c665d8160bab570c992d9b67717314bf4f1cb260afd7e13e235422da74",
+ "notes": "الابتهال بيفضل فاكر مقطعه ومكانه، والسطر بيقول المقطع، والتحديث بيثبّت نفسه على طول",
+ "builtAt": "2026-12-17T14:17:00Z"
 }
