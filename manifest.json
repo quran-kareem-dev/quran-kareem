@@ -1,8 +1,8 @@
 {
- "versionCode": 67,
- "versionName": "2.56",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.56.apk",
- "sha256": "79b7f5ff5d57fad8f72701e3abf1cffba851d01579cbfc97dd40770ea4ff1d56",
- "notes": "الابتهالات: تشغيل/إيقاف والسابق والتالي على الكارت، تنزيل بيكمّل من حيث وقف، وبدء أسرع مع حالة بيجهّز، والتحديث بقى بيقرا المانيفست من غير كاش",
- "builtAt": "2026-12-17T09:37:00Z"
+ "versionCode": 68,
+ "versionName": "2.57",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.57.apk",
+ "sha256": "723c69c6444a14a2f8406b7a745d41319f6f59742d38e770581dba4f2b0c60ce",
+ "notes": "الابتهالات: تشغيل/إيقاف والسابق والتالي على الكارت، تنزيل بيكمّل من حيث وقف، وبدء أسرع مع حالة بيجهّز، والتحديث بيقرا المانيفست من غير كاش",
+ "builtAt": "2026-12-17T09:40:00Z"
 }
