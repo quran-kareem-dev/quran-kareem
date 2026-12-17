@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "2.39",
+  "versionCode": 51,
+  "versionName": "2.40",
   "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem.apk",
-  "sha256": "703d0b8c078c99fea7d1d3cecb18adc97bb0fbd073e8b1d3039a53aeec766b0f",
-  "notes": "غلاف البث يظهر كامل بدون قص",
-  "builtAt": "2026-12-17T01:27:35Z"
+  "sha256": "8f8879ada881b9fcd45c9d08f391da5fe3ea348e31bfd8d5f5e6da019462d38d",
+  "notes": "فقرات الربط تظهر باسم استراحه دقيقه",
+  "builtAt": "2026-12-17T02:08:50Z"
 }
