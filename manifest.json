@@ -1,8 +1,8 @@
 {
- "versionCode": 73,
- "versionName": "2.62",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.62.apk",
- "sha256": "e7fab02d73e87e81525e1c9268e9b3bf73fb82f0385ecfede3abf43b38302cc9",
- "notes": "شريط التقدم في مشغل السورة بقى بيتسحب بالإصبع، والابتهال بياخد وقته (25 ثانية) وبيبان عليه لو حصل خطأ",
- "builtAt": "2026-12-17T13:55:00Z"
+ "versionCode": 74,
+ "versionName": "2.63",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.63.apk",
+ "sha256": "f1c0a9abb71aca444792b59feeb978ff35c84926e6a80434764dfab21477f7e5",
+ "notes": "التشغيل بعد الإيقاف المؤقت بيكمل من نفس المكان، والابتهال بينزل الأول وبعدين يتشغل من الملف",
+ "builtAt": "2026-12-17T14:03:00Z"
 }
