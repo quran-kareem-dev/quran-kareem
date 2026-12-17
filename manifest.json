@@ -1,8 +1,8 @@
 {
- "versionCode": 86,
- "versionName": "2.75",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.75.apk",
- "sha256": "46e371c665d8160bab570c992d9b67717314bf4f1cb260afd7e13e235422da74",
- "notes": "الابتهال بيفضل فاكر مقطعه ومكانه، والسطر بيقول المقطع، والتحديث بيثبّت نفسه على طول",
- "builtAt": "2026-12-17T14:17:00Z"
+ "versionCode": 87,
+ "versionName": "2.76",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.76.apk",
+ "sha256": "30394461b59743dab6ab1a6aac9f2480f438aaa2d504eb6b8daf2c07a07023b3",
+ "notes": "السورة بترجع لمكانها من غير ما تبدأ من الأول، والعداد بيمشي مع الصوت",
+ "builtAt": "2026-12-17T14:32:00Z"
 }
