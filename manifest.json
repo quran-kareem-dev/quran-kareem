@@ -1,8 +1,8 @@
 {
- "versionCode": 64,
- "versionName": "2.53",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.53.apk",
- "sha256": "2441ab5ee27cedd96a8381f83e002512217958f5d374f5a217dabf5ed892b6d0",
- "notes": "الفهرس بقى شاشة كاملة بتظهر في فريم واحد من غير أي حركة، وهيدر الإذاعة فيه الترس والأدوات بدل سهم الرجوع",
- "builtAt": "2026-12-17T09:25:00Z"
+ "versionCode": 65,
+ "versionName": "2.54",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.54.apk",
+ "sha256": "a287fd12ccc502cf48896e1ad6aa1b221303d00b49abea5afcdf1636774508ef",
+ "notes": "عناوين الهيدر بتظهر كاملة من غير قطع: بتترسم بخط التاب نفسه وبتصغّر لحد ما تدخل، ولو لزم بتاخد سطرين",
+ "builtAt": "2026-12-17T09:30:00Z"
 }
