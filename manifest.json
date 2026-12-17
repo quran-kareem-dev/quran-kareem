@@ -1,1 +1,8 @@
-{"versionName":"2.37","versionCode":48,"apkUrl":"","sha256":"","note":"انت على اخر اصدار"}
+{
+  "versionCode": 49,
+  "versionName": "2.38",
+  "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem.apk",
+  "sha256": "c3fb8a0615068496b90a064ebcaf7fb3a6e1ee40de3a52d7f6bc70ec80e72293",
+  "notes": "زر التحديث يعمل الآن من داخل التطبيق",
+  "builtAt": "2026-12-17T01:06:15Z"
+}
