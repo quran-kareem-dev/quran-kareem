@@ -1,8 +1,8 @@
 {
- "versionCode": 57,
- "versionName": "2.46",
+ "versionCode": 58,
+ "versionName": "2.47",
  "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem.apk",
- "sha256": "444cafb9e0daad08031a628c15f6af2a2c4e6fe31c95368fa5ee66a3b3f369bf",
- "notes": "المصحف بيفتح فهرس السور لوحده من غير سورة وراه، واختيار سورة بيقفل الفهرس",
- "builtAt": "2026-12-17T05:12:00Z"
+ "sha256": "b8878dc7dbb0f7c0241f74283d3b7145331d31652b595641414866835193e3ee",
+ "notes": "العنوان تحت الإذاعة بيتغير مع الخانة، وأيقونة الإعدادات بقت ترس",
+ "builtAt": "2026-12-17T05:45:00Z"
 }
