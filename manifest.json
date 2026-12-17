@@ -1,8 +1,8 @@
 {
- "versionCode": 53,
- "versionName": "2.42",
+ "versionCode": 54,
+ "versionName": "2.43",
  "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem.apk",
- "sha256": "e751a1714328bac8347ca9066da3251e9ff4074179569c8c9287d8c451ba89aa",
- "notes": "خانة ابتهالات للنقشبندي وطوبار، وتنزيل كل ابتهال والاستماع له من غير إنترنت",
- "builtAt": "2026-12-17T04:00:00Z"
+ "sha256": "5fd6ed0b38da20747425e50a280c955b3297408b5cb9984e3ce5a943b3424ec9",
+ "notes": "ابتهالات بقت الخانة الرابعة في نفس الصف، وفهرس السور يفتح لوحده من غير صفحة وراه",
+ "builtAt": "2026-12-17T04:26:00Z"
 }
