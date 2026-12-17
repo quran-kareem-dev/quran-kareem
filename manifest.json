@@ -1,8 +1,8 @@
 {
- "versionCode": 76,
- "versionName": "2.65",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.65.apk",
- "sha256": "3e0950e7be2cf73533efb711eab40e7fb4886dc499a182e16ffe364156b2230f",
- "notes": "الابتهال بيشتغل أونلاين من نفس مسار السورة، والوقفة بتكمل من مكانها، ومفيش تنزيل مخفي ورا ضهره",
- "builtAt": "2026-12-17T12:16:00Z"
+ "versionCode": 77,
+ "versionName": "2.66",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.66.apk",
+ "sha256": "44a42013a5750e08f89d0722eb666d9aa79947e7d83df3ed670d3b3ec571972a",
+ "notes": "تشغيل القرآن مبقاش بياخد مصدر الابتهال، والابتهال بيكمّل من مكانه لو وقف، والكارت بقى أصغر، والزرار بيقلب فورًا، والابتهال بينقّل للي بعده لوحده",
+ "builtAt": "2026-12-17T12:40:00Z"
 }
