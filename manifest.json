@@ -1,8 +1,8 @@
 {
- "versionCode": 58,
- "versionName": "2.47",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem.apk",
- "sha256": "b8878dc7dbb0f7c0241f74283d3b7145331d31652b595641414866835193e3ee",
- "notes": "العنوان تحت الإذاعة بيتغير مع الخانة، وأيقونة الإعدادات بقت ترس",
- "builtAt": "2026-12-17T05:45:00Z"
+ "versionCode": 59,
+ "versionName": "2.48",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.48.apk",
+ "sha256": "cd96ee5a0ef98ffc83f5482fc80aadaa934d7eef68b9c9ab1fbb6d8301265532",
+ "notes": "الخروج من المصحف بقى انتقال ناعم، والإعدادات كلها في شاشة واحدة",
+ "builtAt": "2026-12-17T06:08:00Z"
 }
