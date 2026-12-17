@@ -1,8 +1,8 @@
 {
- "versionCode": 69,
- "versionName": "2.58",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.58.apk",
- "sha256": "f6ebdda3316245588a7986824dc7eca389cc52fe97065072ee9368f5d21bd7f2",
- "notes": "شريط شغال دلوقتي رجع في البث المباشر، والإيقاف بقى في البث المباشر بس، وسطر التشخيص بقى يعرض آخر كراش",
- "builtAt": "2026-12-17T13:05:00Z"
+ "versionCode": 70,
+ "versionName": "2.59",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.59.apk",
+ "sha256": "2f52a18e8b7db23581cb49e53d26bc7509cfa23e025c4efd6a58558c450e0ad6",
+ "notes": "الراديو بيكمل شغال وانت بتنقل بين التابات، وزر الإيقاف في بث مباشر بس، وشريط شغال دلوقتي رجع، والابتهالات مش بتخرجك من شاشتها",
+ "builtAt": "2026-12-17T13:31:00Z"
 }
