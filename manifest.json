@@ -1,8 +1,8 @@
 {
- "versionCode": 54,
- "versionName": "2.43",
+ "versionCode": 55,
+ "versionName": "2.44",
  "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem.apk",
- "sha256": "5fd6ed0b38da20747425e50a280c955b3297408b5cb9984e3ce5a943b3424ec9",
- "notes": "ابتهالات بقت الخانة الرابعة في نفس الصف، وفهرس السور يفتح لوحده من غير صفحة وراه",
- "builtAt": "2026-12-17T04:26:00Z"
+ "sha256": "857b4dd148eb4017f3407d1f7e7bdf4b8992493d268d299b05b42a80b9624972",
+ "notes": "إيقاف البث من الإشعار وتشغيله تاني بيرجّع الصوت",
+ "builtAt": "2026-12-17T04:38:00Z"
 }
