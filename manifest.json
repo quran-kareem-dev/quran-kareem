@@ -1,8 +1,8 @@
 {
- "versionCode": 82,
- "versionName": "2.71",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.71.apk",
- "sha256": "7adc3ff10ac6d8f9d0bd5b723058c276421b3c3c2986fd4aa6c4ceaae42f28f4",
- "notes": "الزرار بيرد على طول، والصوت بيبدأ مهما حصل في القفزة، وعداد الوقت في الابتهالات زي القرآن",
- "builtAt": "2026-12-17T13:46:00Z"
+ "versionCode": 83,
+ "versionName": "2.72",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.72.apk",
+ "sha256": "41d5121b6a9f7623fdbf0a47368ded75d5c2dec495649b238ae23fee62b87791",
+ "notes": "المكان بقى محفوظ لكل شاشة ومش بيتصفّر لو التشغيل اتأخر، والتطبيق بيفتح على بث مباشر",
+ "builtAt": "2026-12-17T13:55:00Z"
 }
