@@ -1,8 +1,8 @@
 {
- "versionCode": 80,
- "versionName": "2.69",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.69.apk",
- "sha256": "18c493c163c43a29de20c9da75a5bbec06033d6fe2af4ea5c68b066c1478636a",
- "notes": "القرآن بقى يكمّل من مكانه بعد ما تروح للابتهالات وترجع، والقفزة بتتأكد وبتتعاد لو ماسمعتش",
- "builtAt": "2026-12-17T13:30:00Z"
+ "versionCode": 81,
+ "versionName": "2.70",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.70.apk",
+ "sha256": "c5b1f27bc372a7fb54fb02fda173547e0e24d28b0c45d8e7f92c42b95723492e",
+ "notes": "مفيش ثانية من أول السورة أو الابتهال قبل ما يرجع لمكانه: الخدمة بتبدأ من المكان على طول",
+ "builtAt": "2026-12-17T13:35:00Z"
 }
