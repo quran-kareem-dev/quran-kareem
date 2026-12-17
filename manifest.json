@@ -1,8 +1,8 @@
 {
- "versionCode": 72,
- "versionName": "2.61",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.61.apk",
- "sha256": "9a75e46f19600c30c144e81ca915ec84c720c312e7b8cc1e3ee259e28ea0042a",
- "notes": "رسالة الخطأ بتتشال أول ما الصوت يشتغل، واهتزاز كارت الابتهالات اتصلح، وبانر الخطأ بتاع el.onerror اتشال",
- "builtAt": "2026-12-17T13:48:00Z"
+ "versionCode": 73,
+ "versionName": "2.62",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.62.apk",
+ "sha256": "e7fab02d73e87e81525e1c9268e9b3bf73fb82f0385ecfede3abf43b38302cc9",
+ "notes": "شريط التقدم في مشغل السورة بقى بيتسحب بالإصبع، والابتهال بياخد وقته (25 ثانية) وبيبان عليه لو حصل خطأ",
+ "builtAt": "2026-12-17T13:55:00Z"
 }
