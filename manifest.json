@@ -1,8 +1,8 @@
 {
- "versionCode": 62,
- "versionName": "2.51",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.51.apk",
- "sha256": "60f0ed6fec050e361715ce1a01df80459872fd0da94ae0a297f5efa698568b87",
- "notes": "الخروج من المصحف بقى ناعم: الشاشة اللي تحت الفهرس بتفضل مرسومة، مفيش فريم فاضي ولا دبل، وهيدر الإذاعة بقى اسم التاب المفتوح",
- "builtAt": "2026-12-17T09:16:00Z"
+ "versionCode": 63,
+ "versionName": "2.52",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.52.apk",
+ "sha256": "3f9f7e0c2344b46862e171c44ad417457f5f1426633cd2d7bf4bb3c8235ddba2",
+ "notes": "هيدر الإذاعة بقى زي هيدر المصحف: مفيش سهم رجوع، ومكانه الترس والأدوات، والعنوان في النص اسم التاب المفتوح",
+ "builtAt": "2026-12-17T09:21:00Z"
 }
