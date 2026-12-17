@@ -1,8 +1,8 @@
 {
- "versionCode": 78,
- "versionName": "2.67",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.67.apk",
- "sha256": "04ad689d19577fbb78d86defd36a2a48d9ac15369221a4140437846f02fced62",
- "notes": "الابتهال رقم ٢ عند طوبار بقى من نسخة نضيفة، وجدول البث بقى في بث مباشر بس",
- "builtAt": "2026-12-17T13:17:00Z"
+ "versionCode": 79,
+ "versionName": "2.68",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.68.apk",
+ "sha256": "03051f2c21805e5cf587ccd79c7fa4e6a86a570234cdb39dc768fb371e0675af",
+ "notes": "كل شاشة بتحتفظ بمكانها: القرآن يكمّل من مكانه، والابتهال يكمّل من مكانه، والمكان بيتصفّر لو اختار حاجة تانية أو خلص",
+ "builtAt": "2026-12-17T13:24:00Z"
 }
