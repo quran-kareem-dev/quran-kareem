@@ -1,8 +1,8 @@
 {
- "versionCode": 81,
- "versionName": "2.70",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.70.apk",
- "sha256": "c5b1f27bc372a7fb54fb02fda173547e0e24d28b0c45d8e7f92c42b95723492e",
- "notes": "مفيش ثانية من أول السورة أو الابتهال قبل ما يرجع لمكانه: الخدمة بتبدأ من المكان على طول",
- "builtAt": "2026-12-17T13:35:00Z"
+ "versionCode": 82,
+ "versionName": "2.71",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.71.apk",
+ "sha256": "7adc3ff10ac6d8f9d0bd5b723058c276421b3c3c2986fd4aa6c4ceaae42f28f4",
+ "notes": "الزرار بيرد على طول، والصوت بيبدأ مهما حصل في القفزة، وعداد الوقت في الابتهالات زي القرآن",
+ "builtAt": "2026-12-17T13:46:00Z"
 }
