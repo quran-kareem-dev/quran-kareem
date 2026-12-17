@@ -1,8 +1,8 @@
 {
- "versionCode": 60,
- "versionName": "2.49",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.49.apk",
- "sha256": "5fb18f95266d31d7a14dcef2d3e00dbe26dab29cdb4291e63a01f243e802aed3",
- "notes": "معاينة البسملة في الإعدادات بقت تبان كاملة من غير قطع",
- "builtAt": "2026-12-17T06:16:00Z"
+ "versionCode": 61,
+ "versionName": "2.50",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.50.apk",
+ "sha256": "16a1a4b89a26817705dd411d3d48c5f89716e6575844f45f810e65213be89547",
+ "notes": "معاينة البسملة في الإعدادات بقت بالحجم الحقيقي، على سطرين لو احتاجت، من غير قص، والإعدادات لسه في شاشة واحدة",
+ "builtAt": "2026-12-17T08:25:00Z"
 }
