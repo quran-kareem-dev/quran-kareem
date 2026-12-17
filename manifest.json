@@ -1,8 +1,8 @@
 {
- "versionCode": 83,
- "versionName": "2.72",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.72.apk",
- "sha256": "41d5121b6a9f7623fdbf0a47368ded75d5c2dec495649b238ae23fee62b87791",
- "notes": "المكان بقى محفوظ لكل شاشة ومش بيتصفّر لو التشغيل اتأخر، والتطبيق بيفتح على بث مباشر",
- "builtAt": "2026-12-17T13:55:00Z"
+ "versionCode": 84,
+ "versionName": "2.73",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.73.apk",
+ "sha256": "6dbaa4985d27b786b0a7560adf4b904328612da9472f78ee05e95474234c3772",
+ "notes": "نسخة تشخيص: سطر صغير تحت العداد بيوري المكان المحفوظ وآخر طلب والمكان اللي الخدمة بتقوله",
+ "builtAt": "2026-12-17T14:00:00Z"
 }
