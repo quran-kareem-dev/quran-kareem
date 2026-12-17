@@ -1,8 +1,8 @@
 {
- "versionCode": 79,
- "versionName": "2.68",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.68.apk",
- "sha256": "03051f2c21805e5cf587ccd79c7fa4e6a86a570234cdb39dc768fb371e0675af",
- "notes": "كل شاشة بتحتفظ بمكانها: القرآن يكمّل من مكانه، والابتهال يكمّل من مكانه، والمكان بيتصفّر لو اختار حاجة تانية أو خلص",
- "builtAt": "2026-12-17T13:24:00Z"
+ "versionCode": 80,
+ "versionName": "2.69",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.69.apk",
+ "sha256": "18c493c163c43a29de20c9da75a5bbec06033d6fe2af4ea5c68b066c1478636a",
+ "notes": "القرآن بقى يكمّل من مكانه بعد ما تروح للابتهالات وترجع، والقفزة بتتأكد وبتتعاد لو ماسمعتش",
+ "builtAt": "2026-12-17T13:30:00Z"
 }
