@@ -1,8 +1,8 @@
 {
- "versionCode": 87,
- "versionName": "2.76",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.76.apk",
- "sha256": "30394461b59743dab6ab1a6aac9f2480f438aaa2d504eb6b8daf2c07a07023b3",
- "notes": "السورة بترجع لمكانها من غير ما تبدأ من الأول، والعداد بيمشي مع الصوت",
- "builtAt": "2026-12-17T14:32:00Z"
+ "versionCode": 88,
+ "versionName": "2.77",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.77.apk",
+ "sha256": "c70c24f08192f61bb739536d4a3e5f530e04c6c2b4ced8adfb6503409ff3204a",
+ "notes": "زر «تشغيل السورة» تحت الآية في ورقة التفسير",
+ "builtAt": "2026-12-18T03:10:00Z"
 }
