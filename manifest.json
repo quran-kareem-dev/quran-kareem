@@ -1,8 +1,8 @@
 {
- "versionCode": 88,
- "versionName": "2.77",
- "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.77.apk",
- "sha256": "c70c24f08192f61bb739536d4a3e5f530e04c6c2b4ced8adfb6503409ff3204a",
- "notes": "زر «تشغيل السورة» تحت الآية في ورقة التفسير",
- "builtAt": "2026-12-18T03:10:00Z"
+ "versionCode": 89,
+ "versionName": "2.78",
+ "apkUrl": "https://raw.githubusercontent.com/quran-kareem-dev/quran-kareem/main/quran-kareem-2.78.apk",
+ "sha256": "ae1ecade6ad7e33a9cea01ed468798ebbdaa18736e8d986a418cd3cc7a3ea35d",
+ "notes": "النقل بقى بيتحرك للمقطع اللي شغال بس، والعداد بيمشي لوحده، والسورة بترجع لمكانها من غير ما تتمسح",
+ "builtAt": "2026-12-19T05:11:00Z"
 }
